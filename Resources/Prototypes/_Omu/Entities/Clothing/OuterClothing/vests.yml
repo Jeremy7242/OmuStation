@@ -1,6 +1,6 @@
 #Hazard vest CentComm
 - type: entity
-  parent: ClothingOuterStorageBase
+  parent: [ClothingOuterStorageBase, BaseCentcommContraband]
   id: ClothingOuterVestHazardCC
   name: CentComm hi-viz vest
   description: A high-visibility vest used in work zones. Now in Central Command Colors!

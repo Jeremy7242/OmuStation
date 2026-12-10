@@ -1,6 +1,6 @@
 - type: entity
   parent: ClothingHeadHatHardhatBase
-  id: ClothingHeadHatHardhatWhite
+  id: ClothingHeadHatHardhatGolden
   name: Golden HardHat
   description: A hard hat, painted in cheap gold, used in dangerous working conditions to protect the head. Comes with a built-in flashlight.
   components:
@@ -8,3 +8,14 @@
     sprite: _Omu/Clothing/Head/Hardhats/gold.rsi
   - type: Clothing
     sprite: _Omu/Clothing/Head/Hardhats/gold.rsi
+
+- type: entity
+  parent: [ClothingHeadHatHardhatBase, BaseCentcommContraband]
+  id: ClothingHeadHatHardhatCentral
+  name: CentComm HardHat
+  description: A hard hat, painted in Green, with a golden Stripe, used in dangerous working conditions to protect the head. Comes with a built-in flashlight.
+  components:
+  - type: Sprite
+    sprite: _Omu/Clothing/Head/Hardhats/CCOHardHat.rsi
+  - type: Clothing
+    sprite: _Omu/Clothing/Head/Hardhats/CCOHardHat.rsi

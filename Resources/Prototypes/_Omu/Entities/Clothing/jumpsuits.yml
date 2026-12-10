@@ -332,3 +332,14 @@
     sprite: _Omu/Clothing/Uniforms/Jumpsuit/centcomagentblacksuit.rsi
   - type: Clothing
     sprite: _Omu/Clothing/Uniforms/Jumpsuit/centcomagentblacksuit.rsi
+
+- type: entity
+  parent: [ClothingUniformBase, ClothingUniformFoldableBase, BaseCentcommContraband]
+  id: ClothingUniformJumpsuitCentralHazard
+  name: Central Command Hazard Jumpsuit
+  description: Woven in a fine, Central Command Green. Lets others around you know that you really mean business when it comes to work.
+  components:
+  - type: Sprite
+    sprite: _Omu/Clothing/Uniforms/Jumpsuit/CCO_hazard.rsi
+  - type: Clothing
+    sprite: _Omu/Clothing/Uniforms/Jumpsuit/CCO_hazard.rsi

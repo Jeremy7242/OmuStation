@@ -432,3 +432,25 @@
     - ClothMade
     - Recyclable
     - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingHeadBase, BaseCentcommContraband]
+  id: ClothingHeadBeretCentral
+  name: CCO's beret
+  description: A beret issued to Nanotrasen Central Command Officials. Makes you feel stylish with a sense of authority, use it well.
+  components:
+  - type: Sprite
+    sprite: _Omu/Clothing/Hats/central_beret.rsi
+  - type: Clothing
+    sprite: _Omu/Clothing/Hats/central_beret.rsi
+
+- type: entity
+  parent: [ClothingHeadBase, BaseCentcommContraband]
+  id: ClothingHeadBeretIAA
+  name: IAA's beret
+  description: A beret issued to Nanotrasen internal affairs agents. Makes you feel stylish with a sense of authority, use it well.
+  components:
+  - type: Sprite
+    sprite: _Omu/Clothing/Hats/internal_affairs_beret.rsi
+  - type: Clothing
+    sprite: _Omu/Clothing/Hats/internal_affairs_beret.rsi
