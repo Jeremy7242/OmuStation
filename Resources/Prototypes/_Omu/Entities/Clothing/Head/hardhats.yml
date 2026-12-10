@@ -1,0 +1,10 @@
+- type: entity
+  parent: ClothingHeadHatHardhatBase
+  id: ClothingHeadHatHardhatWhite
+  name: Golden HardHat
+  description: A hard hat, painted in cheap gold, used in dangerous working conditions to protect the head. Comes with a built-in flashlight.
+  components:
+  - type: Sprite
+    sprite: _Omu/Clothing/Head/Hardhats/gold.rsi
+  - type: Clothing
+    sprite: _Omu/Clothing/Head/Hardhats/gold.rsi
